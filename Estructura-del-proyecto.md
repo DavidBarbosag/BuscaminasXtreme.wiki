@@ -1,4 +1,4 @@
-# 2. Estructura del proyecto
+# Estructura del proyecto
 
 Este proyecto está desarrollado con una arquitectura basada en microservicios para lograr escalabilidad, mantenibilidad y alta disponibilidad.
 
