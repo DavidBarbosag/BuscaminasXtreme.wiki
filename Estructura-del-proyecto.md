@@ -35,6 +35,7 @@ Actúa como punto de entrada al sistema:
 
 ## Diagrama de componentes
 
+![ComponentDiagramImage](https://github.com/user-attachments/assets/fe9cb7af-9f3f-41d2-beb2-00346cc59542)
 
 ## Relación entre microservicios
 
