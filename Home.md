@@ -1,38 +1,32 @@
 # Buscaminas Xtreme
 ***
-## Autor: David Alfonso Barbosa Gómez
+## Author: David Alfonso Barbosa Gómez
 ***
-## Resumen 
+## Summary
 
-Buscaminas Xtreme es una reinvención moderna del clásico juego de buscaminas, transformándolo en una experiencia multijugador competitiva y dinámica. El proyecto introduce nuevas mecánicas como movimiento por teclado, colocación estratégica de bombas y modo jugador contra jugador, con el objetivo de brindar una experiencia táctica y más interactiva que el juego original.
+**Buscaminas Xtreme** is a modern reinvention of the classic Minesweeper game, transforming it into a competitive and dynamic multiplayer experience. The project introduces new mechanics such as keyboard-controlled movement, strategic bomb placement, and player-versus-player mode, with the goal of providing a more tactical and interactive experience than the original game.
 
-## Descripción:
+## Description:
 
-### Antecedentes:
+### Background:
 
-El buscaminas clásico es un videojuego de lógica para un solo jugador que ha sido incluido tradicionalmente en sistemas Windows. A pesar de su simplicidad, ha mantenido una base sólida de usuarios gracias a su mecánica adictiva y retos de deducción. Sin embargo, ha permanecido prácticamente sin cambios desde su creación.
+The classic Minesweeper is a single-player logic game traditionally included in Windows systems. Despite its simplicity, it has maintained a solid user base thanks to its addictive gameplay and deductive challenges. However, it has remained virtually unchanged since its creation.
 
-### Problema que se resuelve:
+### Problem Being Solved:
 
-El juego original está limitado por:
+The original game is limited by:
 
-* Su enfoque en un solo jugador.
-
-* Interacción únicamente mediante mouse.
-
-* Falta de profundidad estratégica moderna.
+* Its single-player focus.
+* Interaction only via mouse.
+* Lack of modern strategic depth.
 
 ![{81364900-A09D-4F4C-9CBF-D61A6D4ECCAA}](https://github.com/user-attachments/assets/0ca9f46d-013f-4781-809f-424c03152499)
 
+**Buscaminas Xtreme** aims to address these limitations by introducing:
 
-Buscaminas Xtreme busca abordar estas limitaciones al introducir:
+* A multiplayer system.
+* Keyboard-controlled movement of a player token across the board.
+* The ability to place additional bombs.
+* Competitive mode with scoring.
 
-* Un sistema multijugador.
-
-* Movimiento por teclado de un avatar o ficha sobre el tablero.
-
-* Posibilidad de colocar bombas adicionales.
-
-* Modo competitivo con turnos y puntuación.
-
-![{C961D0DD-D830-4941-B789-A14EA3AE6D60}](https://github.com/user-attachments/assets/bc15fedb-ee78-4bef-8895-5e4eb8064097)
+<img width="916" height="892" alt="image" src="https://github.com/user-attachments/assets/95f284c9-e206-4d86-9920-2310a64ade45" />
