@@ -25,6 +25,11 @@ Provide de User Interface.
 
 <img width="1060" height="666" alt="ComponentDiagramImage" src="https://github.com/user-attachments/assets/6bb44d7f-35b1-4902-83d2-291debec855a" />
 
+## Infrastructure Diagram
+
+<img width="868" height="442" alt="image" src="https://github.com/user-attachments/assets/f5037032-f321-45fd-bf3a-be661cd4ba60" />
+
+
 
 ## Microservices Relationship
 
