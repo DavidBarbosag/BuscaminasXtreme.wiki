@@ -23,7 +23,8 @@ Provide de User Interface.
 
 ## Component Diagram
 
-![ComponentDiagramImage](https://github.com/user-attachments/assets/fe9cb7af-9f3f-41d2-beb2-00346cc59542)
+<img width="1060" height="666" alt="ComponentDiagramImage" src="https://github.com/user-attachments/assets/6bb44d7f-35b1-4902-83d2-291debec855a" />
+
 
 ## Microservices Relationship
 
